@@ -1,4 +1,4 @@
-WSO2 APK provides organization support for Data Planes, which allows organizations to secure their APIs. Thereby, for example if an API named `sample-api` was created in organization `org1`. Users who have a default token will not be allowed to access details of `sample-api` API and invoke it. Instead, users will be able to retrieve API details of `sample-api` and inoke it only if they have a token that was generated based on the `org1` organization.
+APK supports organization/tenant isolation to enable multiple organizations to use the platform independently. Organizations can be managed in the Control Plane, and data can be isolated in the Data Plane. Thereby, for example if an API named `sample-api` was created in organization `org1`. Users who have a default token will not be allowed to access details of `sample-api` API and invoke it. Instead, users will be able to retrieve API details of `sample-api` and inoke it only if they have a token that was generated based on the `org1` organization.
 
 ## Step 1 - Create an Organization
 Let's add the organization CR for `org1` to the namespace to create a new organization.
