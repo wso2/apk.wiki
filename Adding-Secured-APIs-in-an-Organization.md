@@ -63,7 +63,7 @@ By default, APK supports the non-production IDPs. However, APK also supports the
 >
 > Make sure that Helm chart is installed.
 
-1. Use [Postman](https://github.com/wso2/apk/tree/main/test/postman-tests) to get the access token from Non-prod IDP.
+1. Use [Postman](https://github.com/wso2/apk/blob/main/test/postman-tests/README) to get the access token from Non-prod IDP.
 
     Use following details.
 
