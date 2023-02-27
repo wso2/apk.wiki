@@ -41,7 +41,7 @@ Create an API that is associated to an organization.
      cd developer/tryout/samples
      ```
 
-1. Open the `sample-api.yaml` file and add the organization UUID, which was generated in Step 1 to the API definition.
+1. Open the `sample-api.yaml` file and add the organization UUID, which was generated in Step 1 to the API CR.
 
     ```
       spec:
