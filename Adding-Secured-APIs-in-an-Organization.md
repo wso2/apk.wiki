@@ -67,7 +67,7 @@ By default, APK supports the non-production IDPs. However, APK also supports the
 
     Use following details.
 
-     - Grant Type - `Authorization Code`
+     - Grant Type - `authorization_code`
      - Callback URL- `http://httpbin.org`
      - Auth URL - `https://idp.am.wso2.com:9095/oauth2/authorize`
      - Access Token URL - `https://idp.am.wso2.com:9095/oauth2/token`
