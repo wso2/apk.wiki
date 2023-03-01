@@ -1,5 +1,3 @@
-# Using Asgardeo as an IdP
-
 Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to authenticate the APIs that belong to a specific Organization:
 
 ## Step 1 - Create an Organization
