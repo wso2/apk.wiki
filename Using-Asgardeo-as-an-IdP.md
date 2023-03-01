@@ -55,7 +55,7 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
 4. Click **Clear Cookies**.
 5. Click **Get New Access Token**.
      
-      This redirects you to the Asgadeo Sign in page.
+      This redirects you to the Asgardeo Sign in page.
 
 6. Click **Sign in with Organization Login**.
 7. Enter the name of the organization that you created in Step 1.
