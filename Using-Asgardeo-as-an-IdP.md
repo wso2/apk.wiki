@@ -77,7 +77,7 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
 
 4. [Create an organization in APK](https://github.com/wso2/apk/wiki/Organizations#create-an-organization) using the organization CR, which you created in the previous step.
 
-## Step 8 - Invoke the System API
+## Step 8 - Invoke the System APIs
 
 Use the JWT token that you received in the previous step to invoke the system APIs.
  
