@@ -73,7 +73,7 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
 
           Enter the `user_organization` value that you copied above as the `organizationClaimValue:` value.
 
-     4. [Create an organization in APK](https://github.com/wso2/apk/wiki/Adding-Secured-APIs-in-an-Organization#step-1---create-an-organization) using the organization CR, which you created in the previous step.
+     4. [Create an organization in APK](https://github.com/wso2/apk/wiki/Organizations#create-an-organization) using the organization CR, which you created in the previous step.
 
 ## Step 7 - Invoke the API
 
