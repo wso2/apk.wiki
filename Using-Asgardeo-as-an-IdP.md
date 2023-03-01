@@ -1,3 +1,5 @@
+# Using Asgardeo as an IdP
+
 Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to authenticate the APIs that belong to a specific Organization:
 
 ## Step 1 - Create an Organization
@@ -65,7 +67,8 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
      You will receive an access token when the token call is successful.
 
 10. Copy the access token that you see listed as the `id_token`.
-11. Add the organization to the Data Plane.
+
+## Step 7 - Add the organization to the Data Plane
      
      1. Decode the access token using a JWT decoder (e.g., [https://jwt.io/](https://jwt.io/)).
      2. Copy the value listed for `user_organization`, which is in the Payload data section.
@@ -75,6 +78,6 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
 
      4. [Create an organization in APK](https://github.com/wso2/apk/wiki/Organizations#create-an-organization) using the organization CR, which you created in the previous step.
 
-## Step 7 - Invoke the API
+## Step 8 - Invoke the System API
 
-Use the JWT token that you received in the previous step to invoke the `GET` `Runtime API List Services` REST API.
+Use the JWT token that you received in the previous step to invoke the `GET` `Runtime API List Services` system API.
