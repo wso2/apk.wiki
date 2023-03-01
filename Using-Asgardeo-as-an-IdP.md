@@ -20,6 +20,8 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
 
     All the IDP related configurations are listed under **Service Endpoints**.
 
+4. [Share application with sub-organizations](https://wso2.com/asgardeo/docs/guides/organization-management/manage-suborganizations/#share-applications-with-suborganizations).
+
 ## Step 5 - Update the Helm Chart
 
 1. Navigate to the `<APK-HOME>/helm-charts/` directory and open the `values.yaml` file.
@@ -52,19 +54,18 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
      - `Client ID`
      - `Client Secret`
 
-4. Click **Clear Cookies**.
-5. Click **Get New Access Token**.
+4. Click **Get New Access Token**.
      
       This redirects you to the Asgardeo Sign in page.
 
-6. Click **Sign in with Organization Login**.
-7. Enter the name of the organization that you created in Step 1.
-8. Click **Submit**.
-9. Enter the user credentials (email and password) of the user that you created in the sub-organization.
+5. Click **Sign in with Organization Login**.
+6. Enter the name of the organization that you created in Step 1.
+7. Click **Submit**.
+8. Enter the user credentials (email and password) of the user that you created in the sub-organization.
      
      You will receive an access token when the token call is successful.
 
-10. Copy the access token that you see listed as the `id_token`.
+9.  Copy the access token that you see listed as the `id_token`.
 
 ## Step 7 - Add the organization to the Data Plane
      
@@ -78,4 +79,5 @@ Follow the instructions below to use Asgardeo as the Identity Provider (IdP) to 
 
 ## Step 8 - Invoke the System API
 
-Use the JWT token that you received in the previous step to invoke the `GET` `Runtime API List Services` system API.
+Use the JWT token that you received in the previous step to invoke the system APIs.
+ 
